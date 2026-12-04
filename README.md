@@ -5,6 +5,7 @@
 > 非官方项目,与北京燃气公司无关。接口若变动可能导致集成失效。
 
 ## 功能
+<img width="455" height="869" alt="image" src="https://github.com/user-attachments/assets/df3853ee-a822-4ce1-a1f9-f2d3ad6f73d1" />
 
 共 **28 个传感器**:
 
