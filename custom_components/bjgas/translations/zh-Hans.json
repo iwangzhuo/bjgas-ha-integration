@@ -1,0 +1,111 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "北京燃气集成配置",
+        "description": "请填写从北京燃气 App 抓取的 Bearer Token 和用户编号。Token 获取方式见说明文档。",
+        "data": {
+          "token": "Bearer Token(不含 Bearer 前缀)",
+          "user_code": "用户编号(如 12345678901)",
+          "scan_interval": "刷新间隔(秒,最小 60)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "无法连接服务器,请检查网络和 Token",
+      "invalid_auth": "Token 无效或已过期,请重新抓取",
+      "invalid_user_code": "用户编号不正确"
+    },
+    "abort": {
+      "already_configured": "该用户编号已配置"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "balance": {
+        "name": "账户余额"
+      },
+      "year_usage": {
+        "name": "本年度用量"
+      },
+      "month_usage": {
+        "name": "本月用量"
+      },
+      "week_usage": {
+        "name": "近七天用气量"
+      },
+      "gas_price": {
+        "name": "当前气价"
+      },
+      "valve_status": {
+        "name": "阀门状态"
+      },
+      "battery": {
+        "name": "气表电量"
+      },
+      "update_date": {
+        "name": "数据状态日期"
+      },
+      "month_cost": {
+        "name": "本月费用"
+      },
+      "day_1": {
+        "name": "用气量-昨天"
+      },
+      "day_2": {
+        "name": "用气量-前天"
+      },
+      "day_3": {
+        "name": "用气量-3天前"
+      },
+      "day_4": {
+        "name": "用气量-4天前"
+      },
+      "day_5": {
+        "name": "用气量-5天前"
+      },
+      "day_6": {
+        "name": "用气量-6天前"
+      },
+      "day_7": {
+        "name": "用气量-7天前"
+      },
+      "month_1": {
+        "name": "月用量-上月"
+      },
+      "month_2": {
+        "name": "月用量-2月前"
+      },
+      "month_3": {
+        "name": "月用量-3月前"
+      },
+      "month_4": {
+        "name": "月用量-4月前"
+      },
+      "month_5": {
+        "name": "月用量-5月前"
+      },
+      "month_6": {
+        "name": "月用量-6月前"
+      },
+      "month_7": {
+        "name": "月用量-7月前"
+      },
+      "month_8": {
+        "name": "月用量-8月前"
+      },
+      "month_9": {
+        "name": "月用量-9月前"
+      },
+      "month_10": {
+        "name": "月用量-10月前"
+      },
+      "month_11": {
+        "name": "月用量-11月前"
+      },
+      "month_12": {
+        "name": "月用量-12月前"
+      }
+    }
+  }
+}

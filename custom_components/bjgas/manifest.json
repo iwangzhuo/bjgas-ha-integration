@@ -1,0 +1,12 @@
+{
+  "domain": "bjgas",
+  "name": "北京燃气 (Beijing Gas)",
+  "codeowners": ["@workbuddy"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "1.0.0"
+}
